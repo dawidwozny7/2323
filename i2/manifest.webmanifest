@@ -1,0 +1,30 @@
+{
+  "name": "23:23 (iteracja 2)",
+  "short_name": "23:23 · 2",
+  "description": "Głowa na końcówkę seta. Krótkie lekcje dla zawodników.",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050a16",
+  "theme_color": "#050a16",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maska-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
